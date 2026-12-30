@@ -20,3 +20,11 @@ More information will be added here
 | Firstname | Lastname | Email |
 | --------- | -------- | ----- |
 | Andrii | Tymchuk | email@gmail.com |
+
+```mermaid
+graph TD;
+A-->B;
+A-->C;
+B-->D;
+C-->D;
+```
