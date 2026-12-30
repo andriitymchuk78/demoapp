@@ -1,6 +1,6 @@
 # Welcome to my demoAPP project
 ## Summary
-Welcome to the **demoAPP** repository :)
+Welcome to the **demoAPP** repository :fire: :+1:
 
 _DemoAPP_ is a repository for demos
 
